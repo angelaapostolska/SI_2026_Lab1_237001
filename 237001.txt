@@ -1,0 +1,204 @@
+Step 9:
+git checkout -b feature-search-books
+    Switched to a new branch 'feature-search-books'
+
+Step 10:
+git add SI2026Lab1Main.java
+    warning: in the working copy of 'SI2026Lab1Main.java', LF will be replaced by CRLF the next time Git touches it
+git commit -m "Implement book search"
+    [feature-search-books 4bbcdeb] Implement book search
+    1 file changed, 12 insertions(+), 1 deletion(-)
+
+Step 11: 
+git push -u origin feature-search-books
+    Enumerating objects: 5, done.
+    Counting objects: 100% (5/5), done.
+    Delta compression using up to 12 threads
+    Compressing objects: 100% (3/3), done.
+    Writing objects: 100% (3/3), 462 bytes | 231.00 KiB/s, done.
+    Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+    remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+    remote:
+    remote: Create a pull request for 'feature-search-books' on GitHub by visiting:
+    remote:      https://github.com/angelaapostolska/SI_2026_Lab1_237001/pull/new/feature-search-books
+    remote:
+    To https://github.com/angelaapostolska/SI_2026_Lab1_237001.git
+    * [new branch]      feature-search-books -> feature-search-books
+    branch 'feature-search-books' set up to track 'origin/feature-search-books'
+
+Step 12: 
+git checkout master
+    Switched to branch 'master'
+    Your branch is up to date with 'origin/master'.
+    PS D:\finki\softversko\SI_2026_Lab1_237001> git merge feature-search-books
+    Updating a34abb4..4bbcdeb
+    Fast-forward
+    SI2026Lab1Main.java | 13 ++++++++++++-
+    1 file changed, 12 insertions(+), 1 deletion(-)
+
+Step 13: 
+git log --oneline --graph --all
+* 4bbcdeb (HEAD -> master, origin/feature-search-books, feature-search-books) Implement book search
+* a34abb4 (origin/master) Add starter code
+* e4689d2 Initial Commit
+Спојувањето беше fast-forward како што се гледа и во излезот од командата во чекор 12.
+
+Step 14: 
+git push origin master
+    Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+    To https://github.com/angelaapostolska/SI_2026_Lab1_237001.git
+    a34abb4..4bbcdeb  master -> master
+
+Step 15:
+git branch feature-borrow-book
+git branch feature-genre-report
+
+Step 16:
+git checkout feature-borrow-book
+    Switched to branch 'feature-borrow-book'
+    PS D:\finki\softversko\SI_2026_Lab1_237001> git branch
+    * feature-borrow-book
+    feature-genre-report
+    feature-search-books
+    Master
+git add SI2026Lab1Main.java
+git commit -m "Implement borrow book"
+    [feature-borrow-book 70f62b9] Implement borrow book
+    1 file changed, 5 insertions(+), 2 deletions(-)
+
+Step 17:
+git checkout master
+    Switched to branch 'master'
+    Your branch is up to date with 'origin/master’
+git add SI2026Lab1Main.java
+git commit -m "Update borrow message on master"
+    [master 8e4602c] Update borrow message on master
+    1 file changed, 1 insertion(+), 1 deletion(-)
+
+Step 18: 
+git checkout feature-genre-report
+    Switched to branch 'feature-genre-report'
+git add SI2026Lab1Main.java
+git commit -m "Implement genre report"
+    [feature-genre-report 00702c6] Implement genre report
+    1 file changed, 8 insertions(+)
+
+
+Step 19:
+git checkout feature-borrow-book
+    Switched to branch 'feature-borrow-book'
+git push -u origin feature-borrow-book
+    Enumerating objects: 5, done.
+    Counting objects: 100% (5/5), done.
+    Delta compression using up to 12 threads
+    Compressing objects: 100% (3/3), done.
+    Writing objects: 100% (3/3), 428 bytes | 214.00 KiB/s, done.
+    Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+    remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+    remote:
+    remote: Create a pull request for 'feature-borrow-book' on GitHub by visiting:
+    remote:      https://github.com/angelaapostolska/SI_2026_Lab1_237001/pull/new/feature-borrow-book
+    remote:
+    To https://github.com/angelaapostolska/SI_2026_Lab1_237001.git
+    * [new branch]      feature-borrow-book -> feature-borrow-book
+    branch 'feature-borrow-book' set up to track 'origin/feature-borrow-book'.
+
+Step 20:
+git checkout feature-genre-report
+    Switched to branch 'feature-genre-report'
+git push -u origin feature-genre-report
+    Enumerating objects: 5, done.
+    Counting objects: 100% (5/5), done.
+    Delta compression using up to 12 threads
+    Compressing objects: 100% (3/3), done.
+    Writing objects: 100% (3/3), 425 bytes | 212.00 KiB/s, done.
+    Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+    remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+    remote:
+    remote: Create a pull request for 'feature-genre-report' on GitHub by visiting:
+    remote:      https://github.com/angelaapostolska/SI_2026_Lab1_237001/pull/new/feature-genre-report
+    remote:
+    To https://github.com/angelaapostolska/SI_2026_Lab1_237001.git
+    * [new branch]      feature-genre-report -> feature-genre-report
+    branch 'feature-genre-report' set up to track 'origin/feature-genre-report'
+
+Step 21 and 22:
+git checkout feature-borrow-book
+    Switched to branch 'feature-borrow-book'
+    Your branch is up to date with 'origin/feature-borrow-book'.
+git merge master
+    Auto-merging SI2026Lab1Main.java
+    CONFLICT (content): Merge conflict in SI2026Lab1Main.java
+    Automatic merge failed; fix conflicts and then commit the result.
+git add SI2026Lab1Main.java
+git commit -m "Resolve merge conflict with master"
+    [feature-borrow-book 2cef08d] Resolve merge conflict with master
+git status
+    On branch feature-borrow-book
+    Your branch is ahead of 'origin/feature-borrow-book' by 2 commits.
+    (use "git push" to publish your local commits)
+
+    nothing to commit, working tree clean
+
+    Објаснување: Настана конфликт на линија 69 во .javа фајлот. Одлучив да ги оставам моменталните пормени на feature-borrow-book гранката (System.out.println(title + " borrowed successfully."), а ги избришав оние кои што беа повлечени од master гранката (Book checked out). Исто така ги избришав <<<<< ===== >>>>>.
+
+Step 23:
+git checkout master
+    Switched to branch 'master'
+    Your branch is ahead of 'origin/master' by 1 commit.
+    (use "git push" to publish your local commits)
+git merge feature-genre-report
+    Auto-merging SI2026Lab1Main.java
+    Merge made by the 'ort' strategy.
+    SI2026Lab1Main.java | 8 ++++++++
+    1 file changed, 8 insertions(+)
+    PS D:\finki\softversko\SI_2026_Lab1_237001> git log --oneline --graph
+    *   643ec7b (HEAD -> master) Merge branch 'feature-genre-report'
+    |\
+    | * 00702c6 (origin/feature-genre-report, feature-genre-report) Implement genre report
+    * | 8e4602c Update borrow message on master
+    |/
+    * 4bbcdeb (origin/master, origin/feature-search-books, feature-search-books) Implement book search
+    * a34abb4 Add starter code
+    * e4689d2 Initial Commit
+
+    Објаснување: Спојувањето беше рекурзивно бидејќи двете гранки дивергираа (се раздвоија) една од друга, и двете имаа нови commits по нивната последна заедничка точка. Заедничката точка односно Common Ancestor е commit- ot : 4bbcdeb ("Implement book search"). Новата промена на маster e 8e4602c ("Update borrow message on master"), а новата пормена на feature-genre-report е 00702c6 ("Implement genre report"). Бидејќи master гранката е една промена напред од последната заедника точка, git не може само да го помести покажувачот - односно да направи fast forward, па наместо тоа креира нов посебен commit:  643ec7b за да ги спои двете промени.
+
+Step 24:
+git merge feature-borrow-book
+    Auto-merging SI2026Lab1Main.java
+    CONFLICT (content): Merge conflict in SI2026Lab1Main.java
+    Automatic merge failed; fix conflicts and then commit the result.
+git add SI2026Lab1Main.java
+git commit -m "Final merge of borrow feature into master with genre report"
+    [master d76418f] Final merge of borrow feature into master with genre report
+
+    Објаснување: Типот на спојување тука е повторно Recursive, бидјеќи иако претходно ги синхронизирав master i feature-borrow-book, по таа синхронизација, на master гранката се случи нов merge oд feature-genre-report, па така, master гранката е повторно едена промена понапред од feature-borrow-book. Двете гранки содржат промени во истиот фајл, повик на 2 функции од двете одделни гранки (genre-report  веќе merge-нат на master, и borrow-book). Го решив конфликтот така што ги прифатив двете промени, бидејќи во двете гранки се повикуваше во main функцијата метод од фајлот соодветен за секоја гранка (borrowBook() and printBooksByGenre()).
+
+Step 25:
+git push origin master
+    Enumerating objects: 16, done.
+    Counting objects: 100% (16/16), done.
+    Delta compression using up to 12 threads
+    Compressing objects: 100% (10/10), done.
+    Writing objects: 100% (10/10), 1.29 KiB | 165.00 KiB/s, done.
+    Total 10 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+    remote: Resolving deltas: 100% (3/3), completed with 1 local object.
+    To https://github.com/angelaapostolska/SI_2026_Lab1_237001.git
+    4bbcdeb..d76418f  master -> master
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,16 @@
+*   d76418f (HEAD -> master, origin/master) Final merge of borrow feature into master with genre report
+|\
+| *   2cef08d (feature-borrow-book) Resolve merge conflict with master
+| |\
+| * | 70f62b9 (origin/feature-borrow-book) Implement borrow book
+* | |   643ec7b Merge branch 'feature-genre-report'
+|\ \ \
+| |_|/
+|/| |
+| * | 00702c6 (origin/feature-genre-report, feature-genre-report) Implement genre report
+| |/
+* / 8e4602c Update borrow message on master
+|/
+* 4bbcdeb (origin/feature-search-books, feature-search-books) Implement book search
+* a34abb4 Add starter code
+* e4689d2 Initial Commit
