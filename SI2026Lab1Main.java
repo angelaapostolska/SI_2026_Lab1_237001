@@ -53,7 +53,11 @@ class Library {
 
     // TODO: Implement in branch feature-search-books
     public boolean searchBookByTitle(String title) {
-        return false;
+        for (Book book : books) {
+            if (book.getTitle().equalsIgnoreCase(title)) {
+                return true;
+            }
+        }
     }
 
     // TODO: Implement in branch feature-borrow-book
@@ -120,5 +124,12 @@ public class SI2026Lab1Main {
         library.addBook(new Book("1984", "George Orwell", "Dystopian"));
 
         System.out.println("Library initialized.");
+
+        String searchTitle = "The Hobbit";
+        if (library.searchBookByTitle(searchTitle)) {
+            System.out.println("Found: " + searchTitle);
+        } else {
+            System.out.println("Not found: " + searchTitle);
+        }
     }
 }
