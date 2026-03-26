@@ -66,9 +66,9 @@ class Library {
             if (book.getTitle().equalsIgnoreCase(title)) {
                 if (!book.isBorrowed()) {
                     book.setBorrowed(true);
-                    System.out.println("Book borrowed.");
+                    System.out.println(title + " borrowed successfully.");
                 } else {
-                    System.out.println("Book is already borrowed.");
+                    System.out.println("Book '" + title + "' is already borrowed.");
                 }
                 return;
             }
@@ -131,5 +131,8 @@ public class SI2026Lab1Main {
         } else {
             System.out.println("Not found: " + searchTitle);
         }
+
+        library.borrowBook("Clean Code");
+        library.printBorrowedBooks();
     }
 }
